@@ -202,4 +202,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Eternal Return · Updated 2026-12-25 · Shared under the MIT License*
+*Eternal Return · Updated 2026-12-26 · Shared under the MIT License*
